@@ -1,0 +1,12 @@
+{
+    "name": "@wbre/web",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "echo 'SvelteKit belum di-setup",
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@wbre/types": "workspace:*"
+    }
+}
